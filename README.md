@@ -34,7 +34,7 @@
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/yourusername/NeuroCast.git
+    git clone https://github.com/Abdulsametklc/NeuroCast.git
     cd NeuroCast
     ```
 
@@ -94,7 +94,7 @@
 
 1.  **Projeyi İndirin (Clone)**
     ```bash
-    git clone https://github.com/kullaniciadiniz/NeuroCast.git
+    git clone https://github.com/Abdulsametklc/NeuroCast.git
     cd NeuroCast
     ```
 
